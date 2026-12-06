@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10161c" />
+    <meta name="description" content="Seatle is a number puzzle. Same votes. Different Parliament. Work out the seats." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;520;650&display=swap" rel="stylesheet" />
+    <title>Seatle</title>
+    <style>
+      #boot {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        align-content: center;
+        gap: 8px;
+        background: #10161c;
+        color: #f4efe4;
+        font-family: Georgia, serif;
+        text-align: center;
+      }
+      #boot strong { font-size: 3rem; letter-spacing: -0.04em; }
+      #boot span { font-family: "Segoe UI", sans-serif; color: #e7a23c; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; }
+    </style>
+  </head>
+  <body>
+    <div id="boot">
+      <span>Setting out the benches</span>
+      <strong>Seatle</strong>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <noscript>Seatle needs JavaScript to deal the benches.</noscript>
+  </body>
+</html>

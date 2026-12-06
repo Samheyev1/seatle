@@ -1,0 +1,4 @@
+{
+  "frameAncestors": ["*"],
+  "note": "frame-ancestors is sent as a Content-Security-Policy header. Replace * with the authorised parent origin, for example https://example.com, to limit which sites may embed Seatle. * allows any site to embed the game."
+}
